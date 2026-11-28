@@ -1,6 +1,6 @@
 CC=gcc
 CFLAGS=-c -Wall -g
-LDFLAGS=-ljpeg -lm
+LDFLAGS=-ljpeg -lm -lpthread
 
 # mandel and mandelmovie each get their own sources, objects, and executable
 MANDEL_SOURCES= mandel.c jpegrw.c
